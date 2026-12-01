@@ -1,0 +1,39 @@
+{
+  "request": {
+    "completed": [
+      "intro"
+    ],
+    "courses": [
+      {
+        "id": "intro",
+        "requires": []
+      },
+      {
+        "id": "lab",
+        "requires": [
+          "intro"
+        ]
+      },
+      {
+        "id": "studio",
+        "requires": [
+          "lab",
+          "intro"
+        ]
+      }
+    ]
+  },
+  "result": {
+    "ready": [
+      "lab"
+    ],
+    "blocked": [
+      {
+        "id": "studio",
+        "missing": [
+          "lab"
+        ]
+      }
+    ]
+  }
+}
